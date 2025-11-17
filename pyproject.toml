@@ -11,28 +11,23 @@ dependencies = [
     # Data manipulation
     "pandas>=2.0.0",
     "numpy>=1.24.0",
-
     # Data source
     "nba_api>=1.11.3",
-    
     # Machine learning
     "scikit-learn>=1.3.0",
     "xgboost>=2.0.0",
-    
     # Data visualization
     "matplotlib>=3.7.0",
     "seaborn>=0.12.0",
-    
     # Experiment tracking
     "mlflow>=2.10.0",
-    
     # App
     "streamlit>=1.28.0",
-    
     # Jupyter
     "jupyter>=1.0.0",
     "ipython>=8.15.0",
     "ipykernel>=6.25.0",
+    "isodate>=0.7.2",
 ]
 
 [project.optional-dependencies]
