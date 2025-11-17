@@ -13,7 +13,7 @@ dependencies = [
     "numpy>=1.24.0",
 
     # Data source
-    nba_api = ">=1.11.3",
+    "nba_api>=1.11.3",
     
     # Machine learning
     "scikit-learn>=1.3.0",
