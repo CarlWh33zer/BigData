@@ -25,3 +25,6 @@ data/
 
 # SQLite databases (falls automatisch generiert)
 *.db
+
+# Parquet files
+*.parquet
